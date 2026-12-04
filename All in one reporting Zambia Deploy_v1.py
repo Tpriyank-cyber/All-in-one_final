@@ -69,7 +69,7 @@ KPI_DICT = {
         'Cell Avail excl BLU', 'Total E-UTRAN RRC conn stp SR',
         'E-UTRAN E-RAB stp SR', 'E-RAB DR RAN',
         'E-UTRAN Avg PRB usage per TTI DL', 'Average CQI',
-        'Avg RRC conn UE', 'Avg IP thp DL QCI9', 'Non-GBR DL throughput',
+        'Avg RRC conn UE', 'Avg IP thp DL QCI9', 'PMQAP_Thpt',
         'Total LTE data volume, DL + UL',
         'Avg UE distance', 'Intra eNB HO SR',
         'E-UTRAN Intra-Freq HO SR', 'E-UTRAN Inter-Freq HO SR'
